@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "When a suppression rule hides an attack"
-date: 2026-12-12 21:30:00 +0530
+date: 2026-12-12 21:15:00 +0530
 ---
 
 Every SIEM needs rules that say "ignore this". Without them the real alerts drown. But a rule that ignores the wrong
